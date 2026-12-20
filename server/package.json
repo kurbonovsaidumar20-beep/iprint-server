@@ -1,0 +1,3 @@
+{"name":"iprint-backend","version":"1.0.0","private":true,"engines":{"node":">=22.5"},
+ "scripts":{"start":"node --disable-warning=ExperimentalWarning server.js","test":"./test.sh"},
+ "dependencies":{"pdfkit":"^0.15.0"}}
