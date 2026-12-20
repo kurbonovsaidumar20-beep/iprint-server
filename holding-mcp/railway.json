@@ -1,0 +1,1 @@
+{"$schema":"https://railway.com/railway.schema.json","build":{"builder":"DOCKERFILE","dockerfilePath":"holding-mcp/Dockerfile","watchPatterns":["holding-mcp/**"]},"deploy":{"healthcheckPath":"/health","restartPolicyType":"ON_FAILURE"}}

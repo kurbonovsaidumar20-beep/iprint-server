@@ -1,0 +1,3 @@
+{"name":"holding-mcp","version":"0.1.0","private":true,"engines":{"node":">=22.5"},
+ "scripts":{"start":"node --disable-warning=ExperimentalWarning server.js","test":"node --disable-warning=ExperimentalWarning --test test.js"},
+ "dependencies":{"@modelcontextprotocol/sdk":"^1.32.3","zod":"^4.6.7"}}
